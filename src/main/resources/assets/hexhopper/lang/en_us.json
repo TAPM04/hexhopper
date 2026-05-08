@@ -1,0 +1,10 @@
+{
+  "hexhopper.pull_direction": "Pull: %s",
+  "hexhopper.push_direction": "Push: %s",
+  "hexhopper.direction.up": "Up",
+  "hexhopper.direction.down": "Down",
+  "hexhopper.direction.north": "North",
+  "hexhopper.direction.south": "South",
+  "hexhopper.direction.east": "East",
+  "hexhopper.direction.west": "West"
+}

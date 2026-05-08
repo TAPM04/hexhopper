@@ -1,0 +1,47 @@
+{
+  "variants": {
+
+    "facing=down,pull_facing=up":     {"model": "minecraft:block/hopper"},
+    "facing=north,pull_facing=up":    {"model": "minecraft:block/hopper_side"},
+    "facing=east,pull_facing=up":     {"model": "minecraft:block/hopper_side", "y": 90},
+    "facing=south,pull_facing=up":    {"model": "minecraft:block/hopper_side", "y": 180},
+    "facing=west,pull_facing=up":     {"model": "minecraft:block/hopper_side", "y": 270},
+
+    "facing=up,pull_facing=down":     {"model": "minecraft:block/hopper", "x": 180},
+    "facing=north,pull_facing=down":  {"model": "minecraft:block/hopper_side", "y": 180, "x": 180},
+    "facing=south,pull_facing=down":  {"model": "minecraft:block/hopper_side", "y": 0, "x": 180},
+    "facing=east,pull_facing=down":   {"model": "minecraft:block/hopper_side", "y": 270, "x": 180},
+    "facing=west,pull_facing=down":   {"model": "minecraft:block/hopper_side", "y": 90, "x": 180},
+
+    "facing=south,pull_facing=north": {"model": "minecraft:block/hopper", "x": 90},
+    "facing=down,pull_facing=north":  {"model": "minecraft:block/hopper_side", "x": 90},
+    "facing=up,pull_facing=north":    {"model": "minecraft:block/hopper_side", "y": 0, "x": 90, "z":  180},
+    "facing=east,pull_facing=north":  {"model": "minecraft:block/hopper_side", "y": 0, "x": 90, "z":  270},
+    "facing=west,pull_facing=north":  {"model": "minecraft:block/hopper_side", "y": 0, "x": 90, "z" :  90},
+
+    "facing=north,pull_facing=south": {"model": "minecraft:block/hopper", "x": 90, "y" :  180},
+    "facing=down,pull_facing=south":  {"model": "minecraft:block/hopper_side", "x": 90, "y" :  180},
+    "facing=up,pull_facing=south":    {"model": "minecraft:block/hopper_side", "y": 180, "x": 90, "z":  180},
+    "facing=east,pull_facing=south":  {"model": "minecraft:block/hopper_side", "y": 180, "x": 90, "z":  270},
+    "facing=west,pull_facing=south":  {"model": "minecraft:block/hopper_side", "y": 180, "x": 90, "z" :  90},
+
+    "facing=west,pull_facing=east":   {"model": "minecraft:block/hopper", "y": 90, "x": 270, "z":  180},
+    "facing=up,pull_facing=east":   {"model": "minecraft:block/hopper_side", "y": 270, "x": 180, "z": 270},
+    "facing=down,pull_facing=east":     {"model": "minecraft:block/hopper_side", "y": 90, "x": 270, "z":  180},
+    "facing=north,pull_facing=east":   {"model": "minecraft:block/hopper_side", "y": 0, "x": 0, "z": 90},
+    "facing=south,pull_facing=east":   {"model": "minecraft:block/hopper_side", "y": 180, "x": 0, "z": 90},
+
+    "facing=east,pull_facing=west":   {"model": "minecraft:block/hopper", "y": 90, "x": 270},
+    "facing=down,pull_facing=west":   {"model": "minecraft:block/hopper_side", "y": 270, "x": 180, "z": 90},
+    "facing=up,pull_facing=west":     {"model": "minecraft:block/hopper_side", "y": 90, "x": 270},
+    "facing=north,pull_facing=west":   {"model": "minecraft:block/hopper_side", "y": 0, "x": 0, "z": 270},
+    "facing=south,pull_facing=west":   {"model": "minecraft:block/hopper_side", "y": 180, "x": 0, "z": 270},
+
+    "facing=up,pull_facing=up":       {"model": "minecraft:block/hopper", "x": 180},
+    "facing=down,pull_facing=down":   {"model": "minecraft:block/hopper"},
+    "facing=north,pull_facing=north": {"model": "minecraft:block/hopper_side", "x": 90},
+    "facing=south,pull_facing=south": {"model": "minecraft:block/hopper_side", "y": 180, "x": 90},
+    "facing=east,pull_facing=east":   {"model": "minecraft:block/hopper_side", "y": 90, "x": 90},
+    "facing=west,pull_facing=west":   {"model": "minecraft:block/hopper_side", "y": 270, "x": 90}
+  }
+}

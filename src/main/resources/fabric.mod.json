@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "hexhopper",
+	"version": "${version}",
+	"name": "HexHopper",
+	"description": "Place hoppers in all 6 directions and rotate both push and pull independently with a compass. Six faces, full control.",
+	"authors": [
+		"TAPM"
+	],
+	"contact": {
+		"homepage": "https://github.com/tapm/hexhopper",
+		"sources": "https://github.com/tapm/hexhopper",
+		"issues": "https://github.com/tapm/hexhopper/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/hexhopper/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"tapm.hexhopper.HexHopper"
+		],
+		"client": [
+			"tapm.hexhopper.client.HexHopperClient"
+		]
+	},
+	"mixins": [
+		"hexhopper.mixins.json",
+		{
+			"config": "hexhopper.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.2-",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
