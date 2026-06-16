@@ -40,17 +40,6 @@ HexHopper modifies vanilla `HopperBlock` and `HopperBlockEntity` using Mixins. I
 
 ---
 
-## Requirements
-
-| | |
-|---|---|
-| Minecraft | 26.2-snapshot-6 |
-| Fabric Loader | ≥ 0.19.2 |
-| Fabric API | 0.148.1+26.2 |
-| Java | ≥ 25 |
-
----
-
 ## License
 
 [MIT](LICENSE) — © 2026 TAPM
